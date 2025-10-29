@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Item</title>
+</head>
+<body style="font-family: 'Segoe UI', Arial, sans-serif; background: linear-gradient(135deg, #43C6AC, #191654); color: white; text-align: center; padding: 50px;">
+
+<h2 style="font-size: 32px; margin-bottom: 30px;">📝 Add Lost or Found Item</h2>
+
+<form action="/save" method="post" style="background: rgba(255,255,255,0.1); padding: 30px; border-radius: 15px; width: 400px; margin: auto; box-shadow: 0 0 20px rgba(0,0,0,0.3); text-align:left;">
+    <label>Item Name:</label><br>
+    <input type="text" name="itemName" required style="width:100%; padding:8px; border:none; border-radius:5px;"><br><br>
+
+    <label>Description:</label><br>
+    <textarea name="description" rows="3" style="width:100%; padding:8px; border:none; border-radius:5px;"></textarea><br><br>
+
+    <label>Location:</label><br>
+    <input type="text" name="location" required style="width:100%; padding:8px; border:none; border-radius:5px;"><br><br>
+
+    <label>Status:</label><br>
+    <select name="status" style="width:100%; padding:8px; border:none; border-radius:5px;">
+        <option value="Lost">Lost</option>
+        <option value="Found">Found</option>
+    </select><br><br>
+
+    <label>Contact Info:</label><br>
+    <input type="text" name="contact" required style="width:100%; padding:8px; border:none; border-radius:5px;"><br><br>
+
+    <button type="submit" style="width:100%; padding:10px; background:#d3b561; border:none; border-radius:5px; font-weight:bold;">💾 Save Item</button>
+</form>
+
+<br>
+<a href="/" style="color:#cab166; font-weight:bold; text-decoration:none;">⬅ Back to Home</a>
+
+</body>
+</html>

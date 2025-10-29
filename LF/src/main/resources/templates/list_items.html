@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Items</title>
+</head>
+<body style="font-family: 'Segoe UI', Arial, sans-serif; background: linear-gradient(135deg, #373B44, #4286f4); color: white; text-align: center; padding: 40px;">
+
+<h2 style="font-size: 32px; margin-bottom: 30px;">📋 Lost & Found Items</h2>
+
+<table border="0" cellspacing="0" cellpadding="10" style="margin:auto; width:80%; border-collapse:collapse; background:white; color:#333; border-radius:10px; overflow:hidden; box-shadow:0 0 15px rgba(0,0,0,0.3);">
+    <tr style="background:#007BFF; color:white;">
+        <th>ID</th><th>Name</th><th>Description</th><th>Location</th><th>Status</th><th>Contact</th><th>Action</th>
+    </tr>
+    <tr th:each="item : ${items}" style="text-align:center;">
+        <td th:text="${item.id}"></td>
+        <td th:text="${item.itemName}"></td>
+        <td th:text="${item.description}"></td>
+        <td th:text="${item.location}"></td>
+        <td th:text="${item.status}" style="font-weight:bold;"></td>
+        <td th:text="${item.contact}"></td>
+        <td><a th:href="@{/delete/{id}(id=${item.id})}" style="color:#e3817f; text-decoration:none; font-weight:bold;">🗑 Delete</a></td>
+    </tr>
+</table>
+
+<br>
+<a href="/" style="background:#e6c972; color:#212121; padding:10px 20px; border-radius:8px; text-decoration:none; font-weight:bold;">🏠 Back to Home</a>
+
+</body>
+</html>
